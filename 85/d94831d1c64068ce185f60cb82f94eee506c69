@@ -1,0 +1,21 @@
+vim/.vim/vimrc.d/general.vim
+  s_b98f75a8da41e4::t_b7c24e206d7c74 34
+nvim/.config/nvim/lua/options.lua
+  s_b98f75a8da41e4::t_b7c24e206d7c74 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "85d94831d1c64068ce185f60cb82f94eee506c69",
+  "prompts": {},
+  "sessions": {
+    "s_b98f75a8da41e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8b1-1d37-7232-9b57-4adf4ab0be9c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Mathew Han <mathewjhan@gmail.com>"
+    }
+  }
+}
