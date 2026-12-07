@@ -31,7 +31,7 @@ set tabstop=4
 
 " Formatting
 set ai "Auto indent
-set si "Smart indent
+set nosmartindent " Use filetype indentation instead of C-style guesses
 set wrap lbr "Wrap Linebreak"
 
 " Specify the behavior when switching between buffers 

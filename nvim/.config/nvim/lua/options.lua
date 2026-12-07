@@ -21,7 +21,7 @@ opt.expandtab = true
 opt.smarttab = true
 opt.shiftwidth = 2
 opt.tabstop = 4
-opt.smartindent = true
+opt.smartindent = false
 opt.wrap = true
 opt.linebreak = true
 
