@@ -8,20 +8,6 @@ export HOMEBREW_NO_AUTO_UPDATE=1
 export DOTS=~/.dotfiles
 export XDG_CONFIG_HOME=~/.config
 
-alias killtest="sudo pkill -9 haproxy; lsof -ti :41001 -ti :41002 | xargs kill -9 2>/dev/null"
-
-run_with_openai() {
-  # Load OPEN_API_KEY from ~/.env
-  if [ -f "$HOME/.env" ]; then
-    export $(grep -E '^OPENAI_API_KEY=' "$HOME/.env" | xargs)
-  fi
-
-  # Run the provided command with OPEN_API_KEY in its environment
-  LLM_KEY="$OPENAI_API_KEY" OPENAI_API_KEY="$OPENAI_API_KEY" "$@"
-}
-export ANDROID_HOME=/Users/mathew/Library/Android/sdk
-export ANDROID_SDK_ROOT=/Users/mathew/Library/Android/sdk
-
 # Convenient aliases
 alias e="nvim"
 alias lg="lazygit"
@@ -52,11 +38,6 @@ extract-all(){
     for archive in "*.$@"; do
         7z x -o"`basename \"$archive\" .$@`" "$archive"
     done
-}
-
-# virtualenv to jupyter
-venv-jupyter() {
-    python -m ipykernel install --user --name="$@"
 }
 
 
