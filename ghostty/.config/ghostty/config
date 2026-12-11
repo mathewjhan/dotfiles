@@ -1,11 +1,15 @@
-theme = Catppuccin Mocha
+theme = Nord
 window-padding-x = 27
 window-padding-y = 27
 cursor-style = block
-font-family = "sf mono medium"
+font-family = "fira code"
 font-feature = -calt
 shell-integration-features = no-cursor,title,sudo
 quit-after-last-window-closed = true
+gtk-titlebar = false
+gtk-single-instance = false
+window-decoration = false
+working-directory = ~
 
 
 background-opacity = 1.00
